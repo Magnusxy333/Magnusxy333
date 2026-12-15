@@ -3,7 +3,7 @@
 <h1 align="center">I'm Kauã 👋</h1>
 <h3 align="center">A beginner Web developer from Brazil</h3>
 
-- 🔭 I’m currently working on personal projects like [SEMA](https://github.com/Magnusxy333/Projeto-SEMA), [AMES](https://ames.42web.io/?i=2) and others
+- 🔭 I am currently working on personal projects such as [SEMA](https://github.com/Magnusxy333/Projeto-SEMA), [AMES](https://ames.42web.io/?i=2) among others.
 
 - 🌱 I’m currently learning **React, Tailwind, Node, Express and Mongodb**
 
