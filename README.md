@@ -26,7 +26,7 @@ Building end-to-end applications with a focus on clean architecture, authenticat
 
 - **Backend & APIs:** Node.js, Express, PHP 8, REST, JWT & Session Auth
 - **Frontend & Mobile:** React, Next.js, Tailwind CSS, Kotlin, Jetpack Compose
-- **Databases:** MySQL, PostgreSQL, MongoDB, Oracle PL/SQL
+- **Databases:** MariaDB, PostgreSQL, MongoDB
 - **DevOps, Testing & Cloud:** Docker, Git, Linux, Selenium WebDriver, OCI Generative AI
 
 ---
