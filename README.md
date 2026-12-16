@@ -1,7 +1,6 @@
 <div align="center">
 
-# Kauã Carlos
-**Full-Stack Developer | Web, APIs & Mobile**
+# Full-Stack Developer | Web, APIs & Mobile
 
 Building end-to-end applications with a focus on clean architecture, authentication security, and automated testing.
 
