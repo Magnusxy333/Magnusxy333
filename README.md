@@ -15,8 +15,8 @@ Building end-to-end applications with a focus on clean architecture, authenticat
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **AMES** | Activity management platform with user profiles, geolocation tracking, and scheduled reminders deployed in production. | PHP, MySQL, JavaScript | [Live Demo](https://ames.42web.io/?i=2) |
-| **SEMA** | Web application focused on structured workflows and data management | JavaScript, Node.js / PHP | [Live Demo](https://sema.42web.io/?i=1) |
+| **AMES** | Activity management platform with user profiles, geolocation tracking, and automated email reminders (PHPMailer) deployed in production. | PHP 8, MySQL, JavaScript, Bootstrap | [Live Demo](https://ames.42web.io) · [Repo](https://github.com/Magnusxy333/AMES_BACKEND_P2) |
+| **SEMA** | Emergency assistance web platform for Mauá featuring location guides, safety instructions, and login-gated public service surveys and risk-readiness quizzes. | PHP 8, MySQL, JavaScript, Bootstrap | [Live Demo](https://sema.42web.io) · [Repo](https://github.com/Magnusxy333/Projeto-SEMA) |
 | **Contacts System** | Full-stack contacts manager combining a REST API and file storage with a native Android client. | Node.js, Express, MongoDB, Kotlin, Jetpack Compose | [Repository](https://github.com/Magnusxy333) |
 | **E2E Test Suite** | Automated headless browser UI tests validating navigation and search flows. | Node.js, Selenium WebDriver, Chai | [Repository](https://github.com/Magnusxy333) |
 
